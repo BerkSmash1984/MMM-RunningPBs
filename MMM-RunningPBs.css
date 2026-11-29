@@ -1,0 +1,16 @@
+.pb-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 12px;
+}
+
+.pb-table th, .pb-table td {
+    border: 1px solid #ccc;
+    padding: 5px;
+    text-align: left;
+}
+
+.pb-table th {
+    font-weight: bold;
+    background-color: #f0f0f0;
+}

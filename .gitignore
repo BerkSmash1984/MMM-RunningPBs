@@ -1,0 +1,8 @@
+node_modules/
+
+# Local backups
+*.bak
+*_bkup
+*.bkup*
+*.save
+/0
